@@ -2,15 +2,15 @@
   "schema": 1,
   "project": "seahorses-berlin-lithophane",
   "target": "esp32-classic-4mb",
-  "version": 8,
+  "version": 9,
   "minFirmware": 8,
-  "notes": "V08: automatischer Versionscheck, kompatible App-Updates, bestätigte Firmware-Updates.",
+  "notes": "V09: Blinken, Farbwechsel, Regenbogen, eigene Farben, Tempo und Favoriten. Drei-Farben-Blinken mit Firmware V09.",
   "app": {
-    "size": 104375,
-    "sha256": "b329bec2b4315ff58e0a9d851708f342dac4a58034474c28fb3509cce9b47afa"
+    "size": 114633,
+    "sha256": "b412a9c29721d93ec9d51ea5778aa1952b13c04308c885b8063c8a71bdbd56fb"
   },
   "firmware": {
-    "size": 1529264,
-    "sha256": "180fd01db39e1812e16855038ef18e9e7d94a5e73b9bfbe42d19163c7ceb5638"
+    "size": 1529504,
+    "sha256": "89cc742ed8d207736b7606525f4fc1d34af4a2c7246ed8fc303ad9e883651f20"
   }
 }
