@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "project": "seahorses-berlin-lithophane",
+  "target": "esp32-classic-4mb",
+  "version": 8,
+  "minFirmware": 8,
+  "notes": "V08: automatischer Versionscheck, kompatible App-Updates, bestätigte Firmware-Updates.",
+  "app": {
+    "size": 104375,
+    "sha256": "b329bec2b4315ff58e0a9d851708f342dac4a58034474c28fb3509cce9b47afa"
+  },
+  "firmware": {
+    "size": 1529264,
+    "sha256": "180fd01db39e1812e16855038ef18e9e7d94a5e73b9bfbe42d19163c7ceb5638"
+  }
+}
