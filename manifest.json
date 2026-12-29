@@ -2,15 +2,15 @@
   "schema": 1,
   "project": "seahorses-berlin-lithophane",
   "target": "esp32-classic-4mb",
-  "version": 9,
-  "minFirmware": 8,
-  "notes": "V09: Blinken, Farbwechsel, Regenbogen, eigene Farben, Tempo und Favoriten. Drei-Farben-Blinken mit Firmware V09.",
+  "version": 10,
+  "minFirmware": 10,
+  "notes": "V10: optionales, verschlüsseltes Seahorses-Cloud-Gateway, Licht-Fernsteuerung und Geräte-Live-Daten; lokaler Schutz bleibt unabhängig.",
   "app": {
-    "size": 114633,
-    "sha256": "b412a9c29721d93ec9d51ea5778aa1952b13c04308c885b8063c8a71bdbd56fb"
+    "size": 118533,
+    "sha256": "c8adaa7b824cbe0b6e55135d89e4d47c73bc65999981e9e482ed714f35ae544a"
   },
   "firmware": {
-    "size": 1529504,
-    "sha256": "89cc742ed8d207736b7606525f4fc1d34af4a2c7246ed8fc303ad9e883651f20"
+    "size": 1552672,
+    "sha256": "ec479416066dccd6e4775b969c2f00f1c7bd5d0a7cca541f914af832f4f95b44"
   }
 }
