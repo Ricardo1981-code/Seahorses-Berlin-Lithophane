@@ -2,15 +2,15 @@
   "schema": 1,
   "project": "seahorses-berlin-lithophane",
   "target": "esp32-classic-4mb",
-  "version": 10,
-  "minFirmware": 10,
-  "notes": "V10: optionales, verschlüsseltes Seahorses-Cloud-Gateway, Licht-Fernsteuerung und Geräte-Live-Daten; lokaler Schutz bleibt unabhängig.",
+  "version": 12,
+  "minFirmware": 12,
+  "notes": "V12: Fernzugriff korrigiert: TLS-Zertifikatspruefung mit Idle-Task-Prioritaet gegen Watchdog-Neustart. Schutzfunktionen, IPs, Schluessel und Cloudflare bleiben unveraendert.",
   "app": {
-    "size": 118533,
-    "sha256": "c8adaa7b824cbe0b6e55135d89e4d47c73bc65999981e9e482ed714f35ae544a"
+    "size": 119843,
+    "sha256": "f3bba513e90f628a0010b0fc7b1d4e556306d0425ae013bee50a0fe84552a18d"
   },
   "firmware": {
-    "size": 1552672,
-    "sha256": "ec479416066dccd6e4775b969c2f00f1c7bd5d0a7cca541f914af832f4f95b44"
+    "size": 1554800,
+    "sha256": "2e9b1e89502cb3016ad71ad7670141ca0c7a1d35bfe4a5cef20243fb8dba9e2a"
   }
 }
