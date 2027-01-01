@@ -2,15 +2,26 @@
   "schema": 1,
   "project": "seahorses-berlin-lithophane",
   "target": "esp32-classic-4mb",
-  "version": 14,
-  "minFirmware": 14,
-  "notes": "V14: AL-150 lokale fliessende Dimmung mit Berlin-Uhrzeit und 25%-Kanalgrenze nach beaufsichtigtem Test. V13 Funktionen bleiben erhalten.",
+  "version": 16,
+  "minFirmware": 16,
+  "notes": "V16: AL-150 Fernstatus, ATI-Abfrage, Energie und KH-Synchronisierung per Cloud; V15 Dimmtest-Korrektur. Alle lokalen Schutzfunktionen erhalten.",
   "app": {
-    "size": 120231,
-    "sha256": "b714dbb00ae683ed124860060897c15fddbdc619417194e68bd46b740a204174"
+    "size": 120268,
+    "sha256": "e4e173179fdd46ca347237331809ec146de4ba8b48d7acf8fa7a4a8b6ab8ec31"
   },
   "firmware": {
-    "size": 1568912,
-    "sha256": "d3d388051a7b07a9911ecc2fd8e437d8d527496452efa528359973fd9d836d9e"
+    "size": 1571808,
+    "sha256": "38c34a43831001b9c5b7a8e2fd6fdb2ee2865c832d4d0aec6d98002e2b74acbb"
+  },
+  "android": {
+    "version": "1.8",
+    "file": "Seahorses_Berlin_Android.apk",
+    "size": 598856,
+    "sha256": "7e75dc983fc41ba84918b08865a5e7963f8a07a90112b9debe63636529816a1c"
+  },
+  "cloud": {
+    "file": "cloud/worker.js",
+    "size": 15510,
+    "sha256": "9b8b0595ccafa193dfd47b52347ad3f1d848147ada1224ba054ee3f722529851"
   }
 }
