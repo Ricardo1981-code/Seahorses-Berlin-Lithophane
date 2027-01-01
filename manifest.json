@@ -2,22 +2,22 @@
   "schema": 1,
   "project": "seahorses-berlin-lithophane",
   "target": "esp32-classic-4mb",
-  "version": 17,
-  "minFirmware": 17,
-  "notes": "V17: Lokale ATI-Anmeldung, Live-ADC und Leistungsberechnung fuer beide Stratons; kleine LAN-Abfrage, getrennte Tests. Bestehende Schutzfunktionen erhalten.",
+  "version": 19,
+  "minFirmware": 19,
+  "notes": "V19: AL-150 Tagessimulation 00-24 Uhr, Dauer 1-5 Minuten (Standard 1), lokal und beaufsichtigt. Rueckkehr zum nativen Programm.",
   "app": {
-    "size": 123113,
-    "sha256": "2dd0af1c87ffb7f4f2026468b9c59635c1310e212f5545a797bb08c8e86ce816"
+    "size": 123800,
+    "sha256": "a38f729771353e66cc2c8cd8fe9e850ec9ab9a6f9fbce4e13bb1581d8219c21a"
   },
   "firmware": {
-    "size": 1572512,
-    "sha256": "adee023f120b318bd17908d2dea906006324939af765ff29224ccc7779e551a0"
+    "size": 1572288,
+    "sha256": "56e1612c8c23c8402b9761a08f22447b341b19638350b3022d4857630d5be09b"
   },
   "android": {
-    "version": "1.8",
+    "version": "1.9",
     "file": "Seahorses_Berlin_Android.apk",
     "size": 598856,
-    "sha256": "7e75dc983fc41ba84918b08865a5e7963f8a07a90112b9debe63636529816a1c"
+    "sha256": "f10906c587d8fed8209ae88fd4d2553a55535ea14e07dc313fe8056cb8e788ff"
   },
   "cloud": {
     "file": "cloud/worker.js",
