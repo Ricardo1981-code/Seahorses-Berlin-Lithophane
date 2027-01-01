@@ -111,7 +111,7 @@ async function energyStatus(db,now){
 export default {async fetch(req,env){
  try {
   const url=new URL(req.url),path=url.pathname,now=epoch();
-  if(req.method==="GET"&&path==="/")return out({service:"Seahorses Berlin Cloud",schema:1,version:16});
+  if(req.method==="GET"&&path==="/")return out({service:"Seahorses Berlin Cloud",schema:1,version:17});
   if(!env.DB||!hex(env.APP_TOKEN,64)||!hex(env.GATEWAY_TOKEN,64)||env.APP_TOKEN===env.GATEWAY_TOKEN)return out({error:"not_configured"},503);
   const token=(req.headers.get("authorization")||"").replace(/^Bearer /,"");
   const isGateway=path==="/v1/gateway";

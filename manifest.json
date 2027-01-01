@@ -2,16 +2,16 @@
   "schema": 1,
   "project": "seahorses-berlin-lithophane",
   "target": "esp32-classic-4mb",
-  "version": 16,
-  "minFirmware": 16,
-  "notes": "V16: AL-150 Fernstatus, ATI-Abfrage, Energie und KH-Synchronisierung per Cloud; V15 Dimmtest-Korrektur. Alle lokalen Schutzfunktionen erhalten.",
+  "version": 17,
+  "minFirmware": 17,
+  "notes": "V17: Lokale ATI-Anmeldung, Live-ADC und Leistungsberechnung fuer beide Stratons; kleine LAN-Abfrage, getrennte Tests. Bestehende Schutzfunktionen erhalten.",
   "app": {
-    "size": 120268,
-    "sha256": "e4e173179fdd46ca347237331809ec146de4ba8b48d7acf8fa7a4a8b6ab8ec31"
+    "size": 123113,
+    "sha256": "2dd0af1c87ffb7f4f2026468b9c59635c1310e212f5545a797bb08c8e86ce816"
   },
   "firmware": {
-    "size": 1571808,
-    "sha256": "38c34a43831001b9c5b7a8e2fd6fdb2ee2865c832d4d0aec6d98002e2b74acbb"
+    "size": 1572512,
+    "sha256": "adee023f120b318bd17908d2dea906006324939af765ff29224ccc7779e551a0"
   },
   "android": {
     "version": "1.8",
@@ -22,6 +22,6 @@
   "cloud": {
     "file": "cloud/worker.js",
     "size": 15510,
-    "sha256": "9b8b0595ccafa193dfd47b52347ad3f1d848147ada1224ba054ee3f722529851"
+    "sha256": "8c2c26dfdc8371db254fa3b35e595352b058002431f773c1c5cbacf6bb3ef87b"
   }
 }
