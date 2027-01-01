@@ -2,15 +2,15 @@
   "schema": 1,
   "project": "seahorses-berlin-lithophane",
   "target": "esp32-classic-4mb",
-  "version": 12,
-  "minFirmware": 12,
-  "notes": "V12: Fernzugriff korrigiert: TLS-Zertifikatspruefung mit Idle-Task-Prioritaet gegen Watchdog-Neustart. Schutzfunktionen, IPs, Schluessel und Cloudflare bleiben unveraendert.",
+  "version": 14,
+  "minFirmware": 14,
+  "notes": "V14: AL-150 lokale fliessende Dimmung mit Berlin-Uhrzeit und 25%-Kanalgrenze nach beaufsichtigtem Test. V13 Funktionen bleiben erhalten.",
   "app": {
-    "size": 119843,
-    "sha256": "f3bba513e90f628a0010b0fc7b1d4e556306d0425ae013bee50a0fe84552a18d"
+    "size": 120231,
+    "sha256": "b714dbb00ae683ed124860060897c15fddbdc619417194e68bd46b740a204174"
   },
   "firmware": {
-    "size": 1554800,
-    "sha256": "2e9b1e89502cb3016ad71ad7670141ca0c7a1d35bfe4a5cef20243fb8dba9e2a"
+    "size": 1568912,
+    "sha256": "d3d388051a7b07a9911ecc2fd8e437d8d527496452efa528359973fd9d836d9e"
   }
 }
