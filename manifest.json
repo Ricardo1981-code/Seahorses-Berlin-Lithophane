@@ -2,16 +2,16 @@
   "schema": 1,
   "project": "seahorses-berlin-lithophane",
   "target": "esp32-classic-4mb",
-  "version": 20,
+  "version": 21,
   "minFirmware": 20,
-  "notes": "V20: Jebao-Simulation: Dunkelphase mit manuellen Nullwerten, erneute Statusabfrage nach Schreibbefehl und konkreter Abbruchgrund. Android 1.9 bleibt.",
+  "notes": "V21: Deko, Video und Effekt. Bedienoberflaeche ab V20; Firmware nur Versionsnummer. Schutz, Jebao, Cloud und Android 1.9 unveraendert. Helligkeit nach Einbau kalibrieren.",
   "app": {
-    "size": 123800,
-    "sha256": "138e2e321c2b5abb274c2a5b00fd993bb4a883260770a10a4cb90f45995d7379"
+    "size": 125016,
+    "sha256": "54859fb9fa8cedd30d79558d16dcfcb15744de6b3c2e88e659a7f1a038926785"
   },
   "firmware": {
     "size": 1572624,
-    "sha256": "cae7e4ed8a5e84a9087bcadda1ea83dbb4389c62018e3d5d55b01447ef505153"
+    "sha256": "2f23f51ee3e428bd81197f810b5d79ed3af310df329c011f7b9471f213a03112"
   },
   "android": {
     "version": "1.9",
