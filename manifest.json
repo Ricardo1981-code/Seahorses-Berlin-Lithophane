@@ -2,16 +2,16 @@
   "schema": 1,
   "project": "seahorses-berlin-lithophane",
   "target": "esp32-classic-4mb",
-  "version": 19,
-  "minFirmware": 19,
-  "notes": "V19: AL-150 Tagessimulation 00-24 Uhr, Dauer 1-5 Minuten (Standard 1), lokal und beaufsichtigt. Rueckkehr zum nativen Programm.",
+  "version": 20,
+  "minFirmware": 20,
+  "notes": "V20: Jebao-Simulation: Dunkelphase mit manuellen Nullwerten, erneute Statusabfrage nach Schreibbefehl und konkreter Abbruchgrund. Android 1.9 bleibt.",
   "app": {
     "size": 123800,
-    "sha256": "a38f729771353e66cc2c8cd8fe9e850ec9ab9a6f9fbce4e13bb1581d8219c21a"
+    "sha256": "138e2e321c2b5abb274c2a5b00fd993bb4a883260770a10a4cb90f45995d7379"
   },
   "firmware": {
-    "size": 1572288,
-    "sha256": "56e1612c8c23c8402b9761a08f22447b341b19638350b3022d4857630d5be09b"
+    "size": 1572624,
+    "sha256": "cae7e4ed8a5e84a9087bcadda1ea83dbb4389c62018e3d5d55b01447ef505153"
   },
   "android": {
     "version": "1.9",
